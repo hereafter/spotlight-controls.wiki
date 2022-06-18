@@ -5,8 +5,7 @@ Windows 11 build 22000.706 introduces Windows spotlight for desktop background.
 By default it puts its controls on desktop as a "Learn more about this picture"
 icon.
 
-https://www.xda-developers.com/windows-11-build-22000-706-comes-to-insiders-with-windows-spotlight-for-desktop/
-
+https://winaero.com/windows-11-build-22000-706-add-windows-spotlight-to-desktop-in-release-preview/
 
 
 This app give you a less intrusive on-demand control panel for Windows spotlight.
