@@ -35,3 +35,18 @@ The file is placed on desktop named "spotlight.jpg"
 ![image](https://user-images.githubusercontent.com/1483954/174439681-5495c04f-ca82-491a-acc3-e6e229db25a6.png)
 
 
+## Commands for Windows spotlight
+
+### Spotlight Open
+
+### Spotlight Next
+
+### Spotlight Like
+
+### Spotlight Dislike
+
+
+## Windows Spotlight disabled
+
+
+## Windows Spotlight Not Available
