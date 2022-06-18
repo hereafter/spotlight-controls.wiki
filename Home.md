@@ -24,4 +24,14 @@ Use this toggle to show/hide the icon
 ![Screenshot 2022-06-18 211931](https://user-images.githubusercontent.com/1483954/174439545-9b552039-d10e-40f2-8001-31697be7ce6a.png)
 
 
+## Save current spotlight background on Desktop
+
+Use the "Save" button to save current background on desktop as a jpg image.
+
+![Screenshot 2022-06-18 212139](https://user-images.githubusercontent.com/1483954/174439657-310d08c1-eee5-4cdb-8697-85a0efad2a88.png)
+
+The file is placed on desktop named "spotlight.jpg"
+
+![image](https://user-images.githubusercontent.com/1483954/174439681-5495c04f-ca82-491a-acc3-e6e229db25a6.png)
+
 
