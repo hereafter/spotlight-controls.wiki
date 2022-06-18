@@ -1,5 +1,6 @@
 # Control panel for Windows spotlight
 ![StoreLogo scale-100](https://user-images.githubusercontent.com/1483954/174439347-fbf7f1f1-823d-464b-aafa-cee509770778.png)
+
 This app provides a less intrusive on-demand control panel for Windows spotlight.
 
 You may choose to hide the "Learn more about this picture" icon on desktop 
