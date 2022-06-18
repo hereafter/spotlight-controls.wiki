@@ -3,7 +3,7 @@
 
 This app provides a less intrusive on-demand control panel for Windows spotlight.
 
-You may choose to hide the "Learn more about this picture" icon on desktop 
+You may choose to hide the "Learn about this picture" icon on desktop 
 and save any preferred background as an image file.
 All context menu commands provided by windows spotlight are accessible from this control panel.
 
@@ -17,6 +17,11 @@ icon.
 
 https://winaero.com/windows-11-build-22000-706-add-windows-spotlight-to-desktop-in-release-preview/
 
+## Hide "Learn about this picture" icon on desktop
+
+Use this toggle to show/hide the icon
+
+![Screenshot 2022-06-18 211931](https://user-images.githubusercontent.com/1483954/174439545-9b552039-d10e-40f2-8001-31697be7ce6a.png)
 
 
 
