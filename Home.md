@@ -9,7 +9,7 @@ All context menu commands provided by windows spotlight are accessible from this
 
 
 Windows 11 build 22000.706 introduces Windows spotlight for desktop background.
-By default it puts its controls on desktop as a "Learn more about this picture"
+By default it puts its controls on desktop as a "Learn about this picture"
 icon.
 
 ![image](https://user-images.githubusercontent.com/1483954/174439334-2dbc5fc7-72e7-488f-ae2c-b6c52ca84b6e.png)
