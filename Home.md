@@ -1,10 +1,10 @@
 # Control panel for Windows spotlight
-![StoreLogo scale-400](https://user-images.githubusercontent.com/1483954/174439192-6727dfb8-1760-4e6b-8f22-9a262f6a32e9.png) 
+![StoreLogo scale-100](https://user-images.githubusercontent.com/1483954/174439347-fbf7f1f1-823d-464b-aafa-cee509770778.png)
 
 This app give you a less intrusive on-demand control panel for Windows spotlight.
 
 You may choose to hide the "Learn more about this picture" icon on desktop 
-and save any prefered background as an image file.
+and save any preferred background as an image file.
 All context menu commands provided by windows spotlight are accessible from this control panel.
 
 
