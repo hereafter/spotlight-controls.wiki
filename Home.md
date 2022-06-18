@@ -48,5 +48,14 @@ The file is placed on desktop named "spotlight.jpg"
 
 ## Windows Spotlight disabled
 
+![image](https://user-images.githubusercontent.com/1483954/174441561-2e921a3a-23fd-445c-8306-46866f2b70a5.png)
+
+Follow this guide to enable "Windows spotlight"
+
+https://www.windowslatest.com/2022/05/23/microsoft-is-releasing-windows-11-22h2s-new-desktop-spotlight-feature-early/
 
 ## Windows Spotlight Not Available
+
+![image](https://user-images.githubusercontent.com/1483954/174441526-10ad899b-6459-4f5d-9dc9-8907e41e03d0.png)
+
+If you see this, please upgrade your OS to use windows spotlight and this app.
