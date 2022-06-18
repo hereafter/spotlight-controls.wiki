@@ -1,5 +1,6 @@
 
-![appIcon](https://user-images.githubusercontent.com/1483954/174439155-31d71137-632c-4e1e-95cc-96c098b3cad1.png)
+![StoreLogo scale-400](https://user-images.githubusercontent.com/1483954/174439192-6727dfb8-1760-4e6b-8f22-9a262f6a32e9.png)
+
 
 Windows 11 build 22000.706 introduces Windows spotlight for desktop background.
 By default it puts its controls on desktop as a "Learn more about this picture"
