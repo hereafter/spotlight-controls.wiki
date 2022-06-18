@@ -1,5 +1,4 @@
 Windows 11 build 22000.706 introduces Windows spotlight for desktop background.
-
 By default it puts its controls on desktop as a "Learn more about this picture"
 icon.
 
