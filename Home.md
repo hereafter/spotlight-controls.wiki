@@ -37,13 +37,28 @@ The file is placed on desktop named "spotlight.jpg"
 
 ## Commands for Windows spotlight
 
+![image](https://user-images.githubusercontent.com/1483954/174441935-07c276f6-3b69-4945-a3c8-b26ef595da7c.png)
+
+are provided in toolbar
+
+
+![image](https://user-images.githubusercontent.com/1483954/174441899-5b4e37f8-93d6-40eb-8e9d-1ed8a3d218a0.png)
+
+
 ### Spotlight Open
+Search image place with Bing
 
 ### Spotlight Next
 
+Change to next background
+
 ### Spotlight Like
 
+Up vote this picture
+
 ### Spotlight Dislike
+
+Down vote this picture
 
 
 ## Windows Spotlight disabled
